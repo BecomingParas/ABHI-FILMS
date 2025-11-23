@@ -58,14 +58,14 @@ export function HeroSection() {
           variants={item}
           className="font-black uppercase text-white leading-[0.85] tracking-tighter
                      drop-shadow-[0_0_60px_rgba(255,255,255,0.2)]"
-          style={{ fontSize: "clamp(4rem, 11vw, 14rem)" }}
+          style={{ fontSize: "clamp(1rem, 7vw, 8rem)" }}
         >
           ABHI FILMS
         </motion.h1>
 
         <motion.p
           variants={item}
-          className="mt-6 text-lg md:text-2xl lg:text-3xl text-zinc-400 font-light tracking-wide"
+          className="mt-6 text-lg md:text-xl lg:text-2xl text-zinc-400 font-light tracking-wide"
         >
           Capturing Every Moment You Want
         </motion.p>

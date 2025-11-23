@@ -122,22 +122,22 @@ const cards = [
   {
     id: 1,
     label: "project",
-    src: "/professional-product-photography.jpg",
+    src: "/film-1.jpg",
     rotate: -6,
   },
   {
     id: 2,
     label: "personal",
-    src: "/personal-portrait-photography.jpg",
+    src: "/film-2.jpg",
     rotate: 4,
   },
   {
     id: 3,
     label: "wedding",
-    src: "/wedding-ceremony-photography.jpg",
+    src: "/film-3.jpg",
     rotate: -2,
   },
-  { id: 4, label: "event", src: "/creative-photography-art.jpg", rotate: 7 },
+  { id: 4, label: "event", src: "/fim-1.jpg", rotate: 7 },
 ];
 
 export function IntroSection() {
