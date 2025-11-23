@@ -1,0 +1,66 @@
+# Node modules
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Production
+dist/
+
+# Local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Next cache
+.next/cache
+
+# Vercel
+.vercel/
+.vercel/output/
+
+# pnpm store (local caching)
+.pnpm-store/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing / coverage
+coverage/
+
+# Misc cache
+.cache/
+parcel-cache/
+
+# JetBrains
+*.iml
+
+# Optional: build or export folders
+/.turbo/
+/.parcel-cache/
+
+# Local deployment folders
+.netlify/
+.firebase/
